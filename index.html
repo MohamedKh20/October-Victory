@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>نصر أكتوبر المجيد</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700&display=swap" rel="stylesheet">
+  <style>
+   body {
+  margin: 0;
+  font-family: 'Cairo', sans-serif;
+  background-image: url('/كلاب.webp'); /* ← ضع هنا مسار الصورة */
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  color: #fff;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+
+    header {
+      background: #1c1c1c;
+      border-bottom: 2px solid #FFD700;
+      padding: 15px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header h2 {
+      margin: 0;
+      font-size: 1.8em;
+      color: #FFD700;
+    }
+    header button {
+      background: #FFD700;
+      color: #000;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 1em;
+      transition: 0.3s;
+    }
+    header button:hover {
+      background: #fff;
+      color: #000;
+    }
+
+    .hero {
+      padding: 120px 20px 80px;
+      position: relative;
+      animation: fadeIn 2s ease-in-out;
+    }
+    .hero::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Flag_of_Egypt.svg/1920px-Flag_of_Egypt.svg.png');
+      background-size: cover;
+      background-position: center;
+      opacity: 0.05;
+      z-index: 0;
+    }
+    .hero-content {
+      position: relative;
+      z-index: 2;
+    }
+    h1 {
+      font-size: 3em;
+      margin-bottom: 20px;
+      color: #FFD700;
+      text-shadow: 2px 2px #000;
+    }
+    p {
+      font-size: 1.3em;
+      max-width: 700px;
+      margin: auto;
+      line-height: 1.8;
+    }
+    .message-box {
+      background: #222;
+      border: 2px solid #FFD700;
+      padding: 20px;
+      margin-top: 40px;
+      border-radius: 10px;
+    }
+    .article, .army-photo {
+      background: #1a1a1a;
+      padding: 40px 20px;
+      margin-top: 60px;
+      border-top: 3px solid #FFD700;
+    }
+    .article h2, .army-photo h2 {
+      color: #FFD700;
+      margin-bottom: 20px;
+      font-size: 2em;
+    }
+    .article p, .photo-box p {
+      font-size: 1.2em;
+      line-height: 2;
+      max-width: 800px;
+      margin: auto;
+      text-align: justify;
+      color: #ccc;
+    }
+    .photo-box {
+      max-width: 700px;
+      margin: auto;
+      background: #1c1c1c;
+      border: 2px solid #FFD700;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 0 20px #FFD70033;
+    }
+    .photo-box img {
+      width: 100%;
+      border-radius: 8px;
+      margin-bottom: 15px;
+    }
+    footer {
+      background: #000;
+      padding: 20px;
+      margin-top: 60px;
+      border-top: 2px solid #FFD700;
+      font-size: 1em;
+      color: #ccc;
+    }
+    footer strong {
+      color: #FFD700;
+    }
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(-30px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+    @media (max-width: 768px) {
+      h1 { font-size: 2em; }
+      .article h2, .army-photo h2 { font-size: 1.5em; }
+      p, .article p, .photo-box p { font-size: 1em; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- صوت تلقائي متكرر -->
+  <audio id="bg-audio" src="/Albumaty.Com.T7ya.Masr.mp3" preload="auto" autoplay loop></audio>
+
+  <!-- الهيدر -->
+  <header>
+    <h2 id="site-title">نصر أكتوبر المجيد</h2>
+    <button onclick="toggleLanguage()">English</button>
+  </header>
+
+  <!-- واجهة الموقع -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1 id="main-heading">نصر أكتوبر المجيد</h1>
+      <p id="intro-text">نحتفل اليوم بذكرى العبور العظيم، يوم سطّر فيه الشعب المصري ملحمة من البطولة والفداء.</p>
+      <div class="message-box">
+        <p id="message-text">شركة <strong>أبعاد الرؤية للاستشارات الهندسية – فرع الطائف</strong> تحيي الشعب المصري العظيم على ذكرى حرب أكتوبر المجيدة، وتدعو الله أن يحفظ مصر وشعبها من كل سوء.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- مقال وطني -->
+  <section class="article">
+    <h2 id="article-title">نصر أكتوبر… ملحمة وطن لا تُنسى</h2>
+    <p id="article-content">
+      في السادس من أكتوبر عام 1973، سطّر الشعب المصري وقواته المسلحة ملحمة تاريخية خالدة، أعادت للأمة العربية كرامتها، وأثبتت أن الإرادة الصلبة قادرة على تحطيم المستحيل. لم يكن العبور مجرد عملية عسكرية، بل كان عبورًا من اليأس إلى الأمل، من الانكسار إلى الانتصار، ومن الصمت إلى صوت المجد الذي دوّى في سماء الوطن.
+      <br><br>
+      لقد جسّد هذا النصر أسمى معاني التضحية والوحدة، حيث امتزجت دماء الجنود بتراب سيناء الطاهر، لتكتب سطورًا من العزة والفخر في ذاكرة كل عربي. كانت حرب أكتوبر درسًا في التخطيط، والإيمان، والانتماء، ورسالة خالدة بأن الشعوب لا تُهزم إذا امتلكت الإرادة والقيادة الحكيمة.
+      <br><br>
+      وفي هذه الذكرى العظيمة، تتقدم شركة <strong>أبعاد الرؤية للاستشارات الهندسية – فرع الطائف</strong> بأسمى آيات التحية والتقدير إلى الشعب المصري العظيم، الذي قدّم أروع صور البطولة والفداء. نحييكم على ذكراكم المجيدة، وندعو الله أن يحفظ مصر وشعبها، وأن يديم عليها الأمن والعزة والرخاء.
+      <br><br>
+      <strong>كل عام ومصر بخير… وكل نصر وأنتم فخر الأمة.</strong>
+    </p>
+  </section>
+
+  <!-- صورة الجيش المصري -->
+  <section class="army-photo">
+    <h2 id="photo-title">🇪🇬 صورة من قلب البطولة 🇪🇬</h2>
+    <div class="photo-box">
+      <img src="/398.jpg" alt="الجيش المصري" />
+      <p id="photo-caption">الجيش المصري… درع الوطن وسيفه، حامي الأرض والعرض، وصانع النصر في السادس من أكتوبر.</p>
+    </div>
+  </section>
+
+  <!-- الفوتر -->
+  <footer>
+    تنفيذ وإبداع: <strong>محمد خالد</strong><br>
+    © جميع الحقوق محفوظة - نصر أكتوبر المجيد
+  </footer>
+
+  <!-- ترجمة ديناميكية -->
+  <script>
+    let isArabic = true;
+    function toggleLanguage() {
+      isArabic = !isArabic;
+      document.documentElement.lang = isArabic ? "ar" : "en";
+      document.documentElement.dir = isArabic ? "rtl" : "ltr";
+
+      document.getElementById("site-title").textContent = isArabic ? "نصر أكتوبر المجيد" : "October Victory";
+      document.getElementById("main-heading").textContent = isArabic ? "نصر أكتوبر المجيد" : "October Victory";
+      document.getElementById("intro-text").textContent = isArabic
+        ? "نحتفل اليوم بذكرى العبور العظيم، يوم سطّر فيه الشعب المصري ملحمة من البطولة والفداء."
+        :   "Today we celebrate the great crossing, a day when the Egyptian people wrote a legendary chapter of heroism and sacrifice.";
+
+      document.getElementById("message-text").innerHTML = isArabic
+        ? "شركة <strong>أبعاد الرؤية للاستشارات الهندسية – فرع الطائف</strong> تحيي الشعب المصري العظيم على ذكرى حرب أكتوبر المجيدة، وتدعو الله أن يحفظ مصر وشعبها من كل سوء."
+        : "<strong>Abad Al-Ro'ya Engineering Consulting – Taif Branch</strong> salutes the great Egyptian people on the anniversary of the glorious October War, and prays for the safety of Egypt, its people, and its army.";
+
+      document.getElementById("article-title").textContent = isArabic
+        ? "نصر أكتوبر… ملحمة وطن لا تُنسى"
+        : "October Victory… A Nation’s Unforgettable Epic";
+
+      document.getElementById("article-content").innerHTML = isArabic
+        ? `في السادس من أكتوبر عام 1973، سطّر الشعب المصري وقواته المسلحة ملحمة تاريخية خالدة، أعادت للأمة العربية كرامتها، وأثبتت أن الإرادة الصلبة قادرة على تحطيم المستحيل. لم يكن العبور مجرد عملية عسكرية، بل كان عبورًا من اليأس إلى الأمل، من الانكسار إلى الانتصار، ومن الصمت إلى صوت المجد الذي دوّى في سماء الوطن.<br><br>
+        لقد جسّد هذا النصر أسمى معاني التضحية والوحدة، حيث امتزجت دماء الجنود بتراب سيناء الطاهر، لتكتب سطورًا من العزة والفخر في ذاكرة كل عربي. كانت حرب أكتوبر درسًا في التخطيط، والإيمان، والانتماء، ورسالة خالدة بأن الشعوب لا تُهزم إذا امتلكت الإرادة والقيادة الحكيمة.<br><br>
+        وفي هذه الذكرى العظيمة، تتقدم شركة <strong>أبعاد الرؤية للاستشارات الهندسية – فرع الطائف</strong> بأسمى آيات التحية والتقدير إلى الشعب المصري العظيم، الذي قدّم أروع صور البطولة والفداء. نحييكم على ذكراكم المجيدة، وندعو الله أن يحفظ مصر وشعبها، وأن يديم عليها الأمن والعزة والرخاء.<br><br>
+        <strong>كل عام ومصر بخير… وكل نصر وأنتم فخر الأمة.</strong>`
+        : `On October 6, 1973, the Egyptian people and their armed forces wrote a legendary chapter in history, restoring Arab dignity and proving that strong will can overcome the impossible. The crossing was not just a military operation—it was a transition from despair to hope, from defeat to victory, from silence to the roar of glory.<br><br>
+        This victory embodied the highest meanings of sacrifice and unity, as the blood of soldiers mixed with the sacred soil of Sinai, writing lines of pride in the memory of every Arab. The October War was a lesson in planning, faith, and belonging—a timeless message that nations cannot be defeated when they possess will and wise leadership.<br><br>
+        On this great occasion, <strong>Abad Al-Ro'ya Engineering Consulting – Taif Branch</strong> extends its highest salute to the great Egyptian people, who presented the finest images of heroism and sacrifice. We honor your glorious memory and pray that Egypt, its people, and its army remain safe and proud.<br><br>
+        <strong>Happy anniversary to Egypt… Every victory is your pride.</strong>`;
+
+      document.getElementById("photo-title").textContent = isArabic
+        ? "🇪🇬 صورة من قلب البطولة 🇪🇬"
+        : "🇪🇬 A Glimpse of Heroism 🇪🇬";
+
+      document.getElementById("photo-caption").textContent = isArabic
+        ? "الجيش المصري… درع الوطن وسيفه، حامي الأرض والعرض، وصانع النصر في السادس من أكتوبر."
+        : "The Egyptian Army… the shield and sword of the nation, protector of land and honor, and the maker of victory on October 6.";
+    }
+  </script>
+
